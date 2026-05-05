@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "default": "prompt"
+  },
+  "allowlist": [],
+  "env": {},
+  "hooks": {}
+}

@@ -1,0 +1,15 @@
+# Frontend/backend
+/frontend
+/backend
+
+# Claude / AI agent local state
+.claude/cache/
+.claude/logs/
+.claude/tmp/
+.claude/history/
+.claude/sessions/
+.claude/state.json
+
+# Local-only configs
+.claude/*.local.*
+.claude/config.local.yaml
